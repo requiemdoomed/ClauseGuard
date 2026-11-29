@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Outputs the notebook writes on every run
+results/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+*.ipynb   text eol=lf
+*.parquet binary
+*.png     binary
+*.json    text eol=lf
