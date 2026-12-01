@@ -53,4 +53,4 @@ The notebook was tested with no errors on Python 3.8 to 3.13 and in JupyterLite.
 
 ## License
 
-Swayam Shakya (2026), [License and Copyright](https://github.com/requiemdoomed/ClauseGuard/tree/main?tab=License-1-ov-file)
+Swayam Shakya (2026), Bipin GC (2026), [License and Copyright](https://github.com/requiemdoomed/ClauseGuard/tree/main?tab=License-1-ov-file)
