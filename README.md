@@ -6,7 +6,7 @@ The project compares four systems on the same data: MinHash, MinHash + ClauseGua
 
 Author: Swayam Shakya 
 
-Co-Author: Bipin GC.
+Co-Author: Bipin GC
 
 ## Results
 
